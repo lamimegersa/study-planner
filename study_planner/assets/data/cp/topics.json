@@ -1,0 +1,873 @@
+{
+  "topics": [
+    {
+      "id": "arrays",
+      "title": "Arrays",
+      "note": "Contiguous indexed sequences offering O(1) random access. Master linear scans, prefix sums, and tracking running min/max values.",
+      "problems": [
+        {
+          "title": "Two Sum",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/two-sum/",
+          "difficulty": "easy",
+          "tag": "arrays",
+          "level": "beginner"
+        },
+        {
+          "title": "Best Time to Buy and Sell Stock",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+          "difficulty": "easy",
+          "tag": "arrays",
+          "level": "beginner"
+        },
+        {
+          "title": "Team (231A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/231/A",
+          "difficulty": "800",
+          "tag": "arrays",
+          "level": "beginner"
+        },
+        {
+          "title": "Watermelon (4A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/4/A",
+          "difficulty": "800",
+          "tag": "math-arrays",
+          "level": "beginner"
+        },
+        {
+          "title": "Product of Array Except Self",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/product-of-array-except-self/",
+          "difficulty": "medium",
+          "tag": "arrays",
+          "level": "intermediate"
+        },
+        {
+          "title": "Maximum Subarray",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/maximum-subarray/",
+          "difficulty": "medium",
+          "tag": "arrays",
+          "level": "intermediate"
+        },
+        {
+          "title": "BerSU Ball (489B)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/489/B",
+          "difficulty": "1200",
+          "tag": "arrays",
+          "level": "intermediate"
+        },
+        {
+          "title": "First Missing Positive",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/first-missing-positive/",
+          "difficulty": "hard",
+          "tag": "arrays",
+          "level": "advanced"
+        },
+        {
+          "title": "Trapping Rain Water",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/trapping-rain-water/",
+          "difficulty": "hard",
+          "tag": "arrays",
+          "level": "advanced"
+        },
+        {
+          "title": "Little Girl and Maximum Sum (276C)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/276/C",
+          "difficulty": "1500",
+          "tag": "arrays",
+          "level": "advanced"
+        }
+      ]
+    },
+    {
+      "id": "strings",
+      "title": "Strings",
+      "note": "Character sequences with common operations like reversing, case normalization, palindrome checking, and lexicographical comparison.",
+      "problems": [
+        {
+          "title": "Valid Palindrome",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/valid-palindrome/",
+          "difficulty": "easy",
+          "tag": "strings",
+          "level": "beginner"
+        },
+        {
+          "title": "Reverse String",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/reverse-string/",
+          "difficulty": "easy",
+          "tag": "strings",
+          "level": "beginner"
+        },
+        {
+          "title": "Way Too Long Words (71A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/71/A",
+          "difficulty": "800",
+          "tag": "strings",
+          "level": "beginner"
+        },
+        {
+          "title": "Petya and Strings (112A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/112/A",
+          "difficulty": "800",
+          "tag": "strings",
+          "level": "beginner"
+        },
+        {
+          "title": "Longest Substring Without Repeating Characters",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+          "difficulty": "medium",
+          "tag": "strings",
+          "level": "intermediate"
+        },
+        {
+          "title": "Longest Palindromic Substring",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/longest-palindromic-substring/",
+          "difficulty": "medium",
+          "tag": "strings",
+          "level": "intermediate"
+        },
+        {
+          "title": "Registration System (4C)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/4/C",
+          "difficulty": "1300",
+          "tag": "strings",
+          "level": "intermediate"
+        },
+        {
+          "title": "Minimum Window Substring",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/minimum-window-substring/",
+          "difficulty": "hard",
+          "tag": "strings",
+          "level": "advanced"
+        },
+        {
+          "title": "Edit Distance",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/edit-distance/",
+          "difficulty": "medium",
+          "tag": "strings",
+          "level": "advanced"
+        },
+        {
+          "title": "Prefixes and Suffixes (432D)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/432/D",
+          "difficulty": "2000",
+          "tag": "strings",
+          "level": "advanced"
+        }
+      ]
+    },
+    {
+      "id": "hashing",
+      "title": "Hashing",
+      "note": "Hash sets and hash maps give average O(1) lookup, insertion, and frequency counting — ideal for duplicate detection and anagrams.",
+      "problems": [
+        {
+          "title": "Contains Duplicate",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/contains-duplicate/",
+          "difficulty": "easy",
+          "tag": "hashing",
+          "level": "beginner"
+        },
+        {
+          "title": "Valid Anagram",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/valid-anagram/",
+          "difficulty": "easy",
+          "tag": "hashing",
+          "level": "beginner"
+        },
+        {
+          "title": "Boy or Girl (236A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/236/A",
+          "difficulty": "800",
+          "tag": "hashing",
+          "level": "beginner"
+        },
+        {
+          "title": "Anton and Letters (443A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/443/A",
+          "difficulty": "800",
+          "tag": "hashing",
+          "level": "beginner"
+        },
+        {
+          "title": "Group Anagrams",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/group-anagrams/",
+          "difficulty": "medium",
+          "tag": "hashing",
+          "level": "intermediate"
+        },
+        {
+          "title": "Top K Frequent Elements",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/top-k-frequent-elements/",
+          "difficulty": "medium",
+          "tag": "hashing",
+          "level": "intermediate"
+        },
+        {
+          "title": "Winner (2A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/2/A",
+          "difficulty": "1500",
+          "tag": "hashing",
+          "level": "advanced"
+        },
+        {
+          "title": "Longest Consecutive Sequence",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/longest-consecutive-sequence/",
+          "difficulty": "medium",
+          "tag": "hashing",
+          "level": "advanced"
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "title": "Sorting",
+      "note": "Ordering elements in O(n log n) reveals duplicates, pairs, medians, and greedy choices cleanly.",
+      "problems": [
+        {
+          "title": "Merge Sorted Array",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/merge-sorted-array/",
+          "difficulty": "easy",
+          "tag": "sorting",
+          "level": "beginner"
+        },
+        {
+          "title": "Majority Element",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/majority-element/",
+          "difficulty": "easy",
+          "tag": "sorting",
+          "level": "beginner"
+        },
+        {
+          "title": "Helpful Maths (339A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/339/A",
+          "difficulty": "800",
+          "tag": "sorting",
+          "level": "beginner"
+        },
+        {
+          "title": "Amusing Joke (141A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/141/A",
+          "difficulty": "800",
+          "tag": "sorting",
+          "level": "beginner"
+        },
+        {
+          "title": "Merge Intervals",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/merge-intervals/",
+          "difficulty": "medium",
+          "tag": "sorting",
+          "level": "intermediate"
+        },
+        {
+          "title": "Sort Colors",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/sort-colors/",
+          "difficulty": "medium",
+          "tag": "sorting",
+          "level": "intermediate"
+        },
+        {
+          "title": "Vanya and Lanterns (492B)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/492/B",
+          "difficulty": "1200",
+          "tag": "sorting",
+          "level": "intermediate"
+        },
+        {
+          "title": "Count of Smaller Numbers After Self",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/count-of-smaller-numbers-after-self/",
+          "difficulty": "hard",
+          "tag": "sorting",
+          "level": "advanced"
+        },
+        {
+          "title": "Greg and Array (295A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/295/A",
+          "difficulty": "1400",
+          "tag": "sorting",
+          "level": "advanced"
+        }
+      ]
+    },
+    {
+      "id": "two-pointers",
+      "title": "Two Pointers",
+      "note": "Move two indices inward from both ends or at different speeds (slow/fast) to solve array and string problems in O(n) time and O(1) space.",
+      "problems": [
+        {
+          "title": "Move Zeroes",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/move-zeroes/",
+          "difficulty": "easy",
+          "tag": "two-pointers",
+          "level": "beginner"
+        },
+        {
+          "title": "Remove Duplicates from Sorted Array",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+          "difficulty": "easy",
+          "tag": "two-pointers",
+          "level": "beginner"
+        },
+        {
+          "title": "Sereja and Dima (381A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/381/A",
+          "difficulty": "800",
+          "tag": "two-pointers",
+          "level": "beginner"
+        },
+        {
+          "title": "Favorite Sequence (1462A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/1462/A",
+          "difficulty": "800",
+          "tag": "two-pointers",
+          "level": "beginner"
+        },
+        {
+          "title": "3Sum",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/3sum/",
+          "difficulty": "medium",
+          "tag": "two-pointers",
+          "level": "intermediate"
+        },
+        {
+          "title": "Container With Most Water",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/container-with-most-water/",
+          "difficulty": "medium",
+          "tag": "two-pointers",
+          "level": "intermediate"
+        },
+        {
+          "title": "Books (279B)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/279/B",
+          "difficulty": "1400",
+          "tag": "two-pointers",
+          "level": "intermediate"
+        },
+        {
+          "title": "Sliding Window Maximum",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/sliding-window-maximum/",
+          "difficulty": "hard",
+          "tag": "two-pointers",
+          "level": "advanced"
+        },
+        {
+          "title": "Cellular Network (702C)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/702/C",
+          "difficulty": "1500",
+          "tag": "two-pointers",
+          "level": "advanced"
+        }
+      ]
+    },
+    {
+      "id": "recursion",
+      "title": "Recursion",
+      "note": "Break a problem into smaller self-similar subproblems. Always define a clear base case and ensure every recursive step moves toward it.",
+      "problems": [
+        {
+          "title": "Fibonacci Number",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/fibonacci-number/",
+          "difficulty": "easy",
+          "tag": "recursion",
+          "level": "beginner"
+        },
+        {
+          "title": "Power of Two",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/power-of-two/",
+          "difficulty": "easy",
+          "tag": "recursion",
+          "level": "beginner"
+        },
+        {
+          "title": "Reverse Linked List",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/reverse-linked-list/",
+          "difficulty": "easy",
+          "tag": "recursion",
+          "level": "beginner"
+        },
+        {
+          "title": "Merge Two Sorted Lists",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/merge-two-sorted-lists/",
+          "difficulty": "easy",
+          "tag": "recursion",
+          "level": "beginner"
+        },
+        {
+          "title": "Subsets",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/subsets/",
+          "difficulty": "medium",
+          "tag": "recursion",
+          "level": "intermediate"
+        },
+        {
+          "title": "Combination Sum",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/combination-sum/",
+          "difficulty": "medium",
+          "tag": "recursion",
+          "level": "intermediate"
+        },
+        {
+          "title": "Permutation Transformation (1490D)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/1490/D",
+          "difficulty": "1200",
+          "tag": "recursion",
+          "level": "intermediate"
+        },
+        {
+          "title": "N-Queens",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/n-queens/",
+          "difficulty": "hard",
+          "tag": "recursion",
+          "level": "advanced"
+        },
+        {
+          "title": "Word Search II",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/word-search-ii/",
+          "difficulty": "hard",
+          "tag": "recursion",
+          "level": "advanced"
+        }
+      ]
+    },
+    {
+      "id": "stacks-and-queues",
+      "title": "Stacks and Queues",
+      "note": "Stacks follow LIFO (Last-In, First-Out) for matching brackets and undo flows; queues follow FIFO (First-In, First-Out) for streams and BFS.",
+      "problems": [
+        {
+          "title": "Valid Parentheses",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/valid-parentheses/",
+          "difficulty": "easy",
+          "tag": "stack",
+          "level": "beginner"
+        },
+        {
+          "title": "Implement Queue using Stacks",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/implement-queue-using-stacks/",
+          "difficulty": "easy",
+          "tag": "queue",
+          "level": "beginner"
+        },
+        {
+          "title": "Number of Recent Calls",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/number-of-recent-calls/",
+          "difficulty": "easy",
+          "tag": "queue",
+          "level": "beginner"
+        },
+        {
+          "title": "Baseball Game",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/baseball-game/",
+          "difficulty": "easy",
+          "tag": "stack",
+          "level": "beginner"
+        },
+        {
+          "title": "Daily Temperatures",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/daily-temperatures/",
+          "difficulty": "medium",
+          "tag": "stacks-and-queues",
+          "level": "intermediate"
+        },
+        {
+          "title": "Evaluate Reverse Polish Notation",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+          "difficulty": "medium",
+          "tag": "stacks-and-queues",
+          "level": "intermediate"
+        },
+        {
+          "title": "Alternating Current (343B)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/343/B",
+          "difficulty": "1600",
+          "tag": "stacks-and-queues",
+          "level": "advanced"
+        },
+        {
+          "title": "Largest Rectangle in Histogram",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+          "difficulty": "hard",
+          "tag": "stacks-and-queues",
+          "level": "advanced"
+        }
+      ]
+    },
+    {
+      "id": "binary-search",
+      "title": "Binary Search",
+      "note": "Halve a monotonic search space at each step to locate targets or boundary answers in O(log n) time.",
+      "problems": [
+        {
+          "title": "Binary Search",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/binary-search/",
+          "difficulty": "easy",
+          "tag": "binary-search",
+          "level": "beginner"
+        },
+        {
+          "title": "Search Insert Position",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/search-insert-position/",
+          "difficulty": "easy",
+          "tag": "binary-search",
+          "level": "beginner"
+        },
+        {
+          "title": "First Bad Version",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/first-bad-version/",
+          "difficulty": "easy",
+          "tag": "binary-search",
+          "level": "beginner"
+        },
+        {
+          "title": "Sqrt(x)",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/sqrtx/",
+          "difficulty": "easy",
+          "tag": "binary-search",
+          "level": "beginner"
+        },
+        {
+          "title": "Search in Rotated Sorted Array",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+          "difficulty": "medium",
+          "tag": "binary-search",
+          "level": "intermediate"
+        },
+        {
+          "title": "Koko Eating Bananas",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/koko-eating-bananas/",
+          "difficulty": "medium",
+          "tag": "binary-search",
+          "level": "intermediate"
+        },
+        {
+          "title": "Poisoned Dagger (1613C)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/1613/C",
+          "difficulty": "1200",
+          "tag": "binary-search",
+          "level": "intermediate"
+        },
+        {
+          "title": "Median of Two Sorted Arrays",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+          "difficulty": "hard",
+          "tag": "binary-search",
+          "level": "advanced"
+        },
+        {
+          "title": "Hamburger (371C)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/371/C",
+          "difficulty": "1600",
+          "tag": "binary-search",
+          "level": "advanced"
+        }
+      ]
+    },
+    {
+      "id": "trees",
+      "title": "Trees",
+      "note": "Hierarchical structures built from nodes and children. Practice DFS (preorder, inorder, postorder) and BFS level-order traversals.",
+      "problems": [
+        {
+          "title": "Maximum Depth of Binary Tree",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+          "difficulty": "easy",
+          "tag": "trees",
+          "level": "beginner"
+        },
+        {
+          "title": "Invert Binary Tree",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/invert-binary-tree/",
+          "difficulty": "easy",
+          "tag": "trees",
+          "level": "beginner"
+        },
+        {
+          "title": "Same Tree",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/same-tree/",
+          "difficulty": "easy",
+          "tag": "trees",
+          "level": "beginner"
+        },
+        {
+          "title": "Path Sum",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/path-sum/",
+          "difficulty": "easy",
+          "tag": "trees",
+          "level": "beginner"
+        },
+        {
+          "title": "Binary Tree Level Order Traversal",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+          "difficulty": "medium",
+          "tag": "trees",
+          "level": "intermediate"
+        },
+        {
+          "title": "Validate Binary Search Tree",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/validate-binary-search-tree/",
+          "difficulty": "medium",
+          "tag": "trees",
+          "level": "intermediate"
+        },
+        {
+          "title": "Kefa and Park (580C)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/580/C",
+          "difficulty": "1500",
+          "tag": "trees",
+          "level": "intermediate"
+        },
+        {
+          "title": "Serialize and Deserialize Binary Tree",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+          "difficulty": "hard",
+          "tag": "trees",
+          "level": "advanced"
+        },
+        {
+          "title": "Tree Painting (1187E)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/1187/E",
+          "difficulty": "2100",
+          "tag": "trees",
+          "level": "advanced"
+        }
+      ]
+    },
+    {
+      "id": "graphs",
+      "title": "Graphs",
+      "note": "Model networks of vertices and edges using adjacency lists or grids. Track visited nodes carefully during BFS and DFS.",
+      "problems": [
+        {
+          "title": "Find if Path Exists in Graph",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+          "difficulty": "easy",
+          "tag": "graphs",
+          "level": "beginner"
+        },
+        {
+          "title": "Find the Town Judge",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/find-the-town-judge/",
+          "difficulty": "easy",
+          "tag": "graphs",
+          "level": "beginner"
+        },
+        {
+          "title": "Find Center of Star Graph",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/find-center-of-star-graph/",
+          "difficulty": "easy",
+          "tag": "graphs",
+          "level": "beginner"
+        },
+        {
+          "title": "Flood Fill",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/flood-fill/",
+          "difficulty": "easy",
+          "tag": "graphs",
+          "level": "beginner"
+        },
+        {
+          "title": "Number of Islands",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/number-of-islands/",
+          "difficulty": "medium",
+          "tag": "graphs",
+          "level": "intermediate"
+        },
+        {
+          "title": "Course Schedule",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/course-schedule/",
+          "difficulty": "medium",
+          "tag": "graphs",
+          "level": "intermediate"
+        },
+        {
+          "title": "Two Buttons (520B)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/520/B",
+          "difficulty": "1400",
+          "tag": "graphs",
+          "level": "intermediate"
+        },
+        {
+          "title": "Word Ladder",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/word-ladder/",
+          "difficulty": "hard",
+          "tag": "graphs",
+          "level": "advanced"
+        },
+        {
+          "title": "Dijkstra? (20C)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/20/C",
+          "difficulty": "1900",
+          "tag": "graphs",
+          "level": "advanced"
+        }
+      ]
+    },
+    {
+      "id": "dynamic-programming",
+      "title": "Dynamic Programming",
+      "note": "Solve problems with overlapping subproblems by caching results (memoization) or building answers iteratively bottom-up (tabulation).",
+      "problems": [
+        {
+          "title": "Climbing Stairs",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/climbing-stairs/",
+          "difficulty": "easy",
+          "tag": "dp",
+          "level": "beginner"
+        },
+        {
+          "title": "Min Cost Climbing Stairs",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+          "difficulty": "easy",
+          "tag": "dp",
+          "level": "beginner"
+        },
+        {
+          "title": "Pascal's Triangle",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/pascals-triangle/",
+          "difficulty": "easy",
+          "tag": "dp",
+          "level": "beginner"
+        },
+        {
+          "title": "Hit the Lottery (996A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/996/A",
+          "difficulty": "800",
+          "tag": "dp-greedy",
+          "level": "beginner"
+        },
+        {
+          "title": "Coin Change",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/coin-change/",
+          "difficulty": "medium",
+          "tag": "dynamic-programming",
+          "level": "intermediate"
+        },
+        {
+          "title": "Longest Increasing Subsequence",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/longest-increasing-subsequence/",
+          "difficulty": "medium",
+          "tag": "dynamic-programming",
+          "level": "intermediate"
+        },
+        {
+          "title": "Boredom (455A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/455/A",
+          "difficulty": "1500",
+          "tag": "dynamic-programming",
+          "level": "intermediate"
+        },
+        {
+          "title": "Regular Expression Matching",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/regular-expression-matching/",
+          "difficulty": "hard",
+          "tag": "dynamic-programming",
+          "level": "advanced"
+        },
+        {
+          "title": "Flowers (474D)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/474/D",
+          "difficulty": "1700",
+          "tag": "dynamic-programming",
+          "level": "advanced"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.iml
+
+# Node / Python
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.env
+*.log
+
+# Flutter / Dart build artifacts
+study_planner/build/
+study_planner/.dart_tool/
+study_planner/.flutter-plugins-dependencies
+study_planner/.pub-cache/
+study_planner/.pub/
+study_planner/coverage/

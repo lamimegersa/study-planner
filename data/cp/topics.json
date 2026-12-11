@@ -1,0 +1,433 @@
+{
+  "topics": [
+    {
+      "id": "arrays",
+      "title": "Arrays",
+      "note": "Contiguous indexed sequences offering O(1) random access. Master linear scans, prefix sums, and tracking running min/max values.",
+      "problems": [
+        {
+          "title": "Two Sum",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/two-sum/",
+          "difficulty": "easy",
+          "tag": "arrays",
+          "level": "beginner"
+        },
+        {
+          "title": "Best Time to Buy and Sell Stock",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+          "difficulty": "easy",
+          "tag": "arrays",
+          "level": "beginner"
+        },
+        {
+          "title": "Team (231A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/231/A",
+          "difficulty": "800",
+          "tag": "arrays",
+          "level": "beginner"
+        },
+        {
+          "title": "Watermelon (4A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/4/A",
+          "difficulty": "800",
+          "tag": "math-arrays",
+          "level": "beginner"
+        }
+      ]
+    },
+    {
+      "id": "strings",
+      "title": "Strings",
+      "note": "Character sequences with common operations like reversing, case normalization, palindrome checking, and lexicographical comparison.",
+      "problems": [
+        {
+          "title": "Valid Palindrome",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/valid-palindrome/",
+          "difficulty": "easy",
+          "tag": "strings",
+          "level": "beginner"
+        },
+        {
+          "title": "Reverse String",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/reverse-string/",
+          "difficulty": "easy",
+          "tag": "strings",
+          "level": "beginner"
+        },
+        {
+          "title": "Way Too Long Words (71A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/71/A",
+          "difficulty": "800",
+          "tag": "strings",
+          "level": "beginner"
+        },
+        {
+          "title": "Petya and Strings (112A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/112/A",
+          "difficulty": "800",
+          "tag": "strings",
+          "level": "beginner"
+        }
+      ]
+    },
+    {
+      "id": "hashing",
+      "title": "Hashing",
+      "note": "Hash sets and hash maps give average O(1) lookup, insertion, and frequency counting — ideal for duplicate detection and anagrams.",
+      "problems": [
+        {
+          "title": "Contains Duplicate",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/contains-duplicate/",
+          "difficulty": "easy",
+          "tag": "hashing",
+          "level": "beginner"
+        },
+        {
+          "title": "Valid Anagram",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/valid-anagram/",
+          "difficulty": "easy",
+          "tag": "hashing",
+          "level": "beginner"
+        },
+        {
+          "title": "Boy or Girl (236A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/236/A",
+          "difficulty": "800",
+          "tag": "hashing",
+          "level": "beginner"
+        },
+        {
+          "title": "Anton and Letters (443A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/443/A",
+          "difficulty": "800",
+          "tag": "hashing",
+          "level": "beginner"
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "title": "Sorting",
+      "note": "Ordering elements in O(n log n) reveals duplicates, pairs, medians, and greedy choices cleanly.",
+      "problems": [
+        {
+          "title": "Merge Sorted Array",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/merge-sorted-array/",
+          "difficulty": "easy",
+          "tag": "sorting",
+          "level": "beginner"
+        },
+        {
+          "title": "Majority Element",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/majority-element/",
+          "difficulty": "easy",
+          "tag": "sorting",
+          "level": "beginner"
+        },
+        {
+          "title": "Helpful Maths (339A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/339/A",
+          "difficulty": "800",
+          "tag": "sorting",
+          "level": "beginner"
+        },
+        {
+          "title": "Amusing Joke (141A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/141/A",
+          "difficulty": "800",
+          "tag": "sorting",
+          "level": "beginner"
+        }
+      ]
+    },
+    {
+      "id": "two-pointers",
+      "title": "Two Pointers",
+      "note": "Move two indices inward from both ends or at different speeds (slow/fast) to solve array and string problems in O(n) time and O(1) space.",
+      "problems": [
+        {
+          "title": "Move Zeroes",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/move-zeroes/",
+          "difficulty": "easy",
+          "tag": "two-pointers",
+          "level": "beginner"
+        },
+        {
+          "title": "Remove Duplicates from Sorted Array",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+          "difficulty": "easy",
+          "tag": "two-pointers",
+          "level": "beginner"
+        },
+        {
+          "title": "Sereja and Dima (381A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/381/A",
+          "difficulty": "800",
+          "tag": "two-pointers",
+          "level": "beginner"
+        },
+        {
+          "title": "Favorite Sequence (1462A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/1462/A",
+          "difficulty": "800",
+          "tag": "two-pointers",
+          "level": "beginner"
+        }
+      ]
+    },
+    {
+      "id": "recursion",
+      "title": "Recursion",
+      "note": "Break a problem into smaller self-similar subproblems. Always define a clear base case and ensure every recursive step moves toward it.",
+      "problems": [
+        {
+          "title": "Fibonacci Number",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/fibonacci-number/",
+          "difficulty": "easy",
+          "tag": "recursion",
+          "level": "beginner"
+        },
+        {
+          "title": "Power of Two",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/power-of-two/",
+          "difficulty": "easy",
+          "tag": "recursion",
+          "level": "beginner"
+        },
+        {
+          "title": "Reverse Linked List",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/reverse-linked-list/",
+          "difficulty": "easy",
+          "tag": "recursion",
+          "level": "beginner"
+        },
+        {
+          "title": "Merge Two Sorted Lists",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/merge-two-sorted-lists/",
+          "difficulty": "easy",
+          "tag": "recursion",
+          "level": "beginner"
+        }
+      ]
+    },
+    {
+      "id": "stacks-and-queues",
+      "title": "Stacks and Queues",
+      "note": "Stacks follow LIFO (Last-In, First-Out) for matching brackets and undo flows; queues follow FIFO (First-In, First-Out) for streams and BFS.",
+      "problems": [
+        {
+          "title": "Valid Parentheses",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/valid-parentheses/",
+          "difficulty": "easy",
+          "tag": "stack",
+          "level": "beginner"
+        },
+        {
+          "title": "Implement Queue using Stacks",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/implement-queue-using-stacks/",
+          "difficulty": "easy",
+          "tag": "queue",
+          "level": "beginner"
+        },
+        {
+          "title": "Number of Recent Calls",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/number-of-recent-calls/",
+          "difficulty": "easy",
+          "tag": "queue",
+          "level": "beginner"
+        },
+        {
+          "title": "Baseball Game",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/baseball-game/",
+          "difficulty": "easy",
+          "tag": "stack",
+          "level": "beginner"
+        }
+      ]
+    },
+    {
+      "id": "binary-search",
+      "title": "Binary Search",
+      "note": "Halve a monotonic search space at each step to locate targets or boundary answers in O(log n) time.",
+      "problems": [
+        {
+          "title": "Binary Search",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/binary-search/",
+          "difficulty": "easy",
+          "tag": "binary-search",
+          "level": "beginner"
+        },
+        {
+          "title": "Search Insert Position",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/search-insert-position/",
+          "difficulty": "easy",
+          "tag": "binary-search",
+          "level": "beginner"
+        },
+        {
+          "title": "First Bad Version",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/first-bad-version/",
+          "difficulty": "easy",
+          "tag": "binary-search",
+          "level": "beginner"
+        },
+        {
+          "title": "Sqrt(x)",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/sqrtx/",
+          "difficulty": "easy",
+          "tag": "binary-search",
+          "level": "beginner"
+        }
+      ]
+    },
+    {
+      "id": "trees",
+      "title": "Trees",
+      "note": "Hierarchical structures built from nodes and children. Practice DFS (preorder, inorder, postorder) and BFS level-order traversals.",
+      "problems": [
+        {
+          "title": "Maximum Depth of Binary Tree",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+          "difficulty": "easy",
+          "tag": "trees",
+          "level": "beginner"
+        },
+        {
+          "title": "Invert Binary Tree",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/invert-binary-tree/",
+          "difficulty": "easy",
+          "tag": "trees",
+          "level": "beginner"
+        },
+        {
+          "title": "Same Tree",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/same-tree/",
+          "difficulty": "easy",
+          "tag": "trees",
+          "level": "beginner"
+        },
+        {
+          "title": "Path Sum",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/path-sum/",
+          "difficulty": "easy",
+          "tag": "trees",
+          "level": "beginner"
+        }
+      ]
+    },
+    {
+      "id": "graphs",
+      "title": "Graphs",
+      "note": "Model networks of vertices and edges using adjacency lists or grids. Track visited nodes carefully during BFS and DFS.",
+      "problems": [
+        {
+          "title": "Find if Path Exists in Graph",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+          "difficulty": "easy",
+          "tag": "graphs",
+          "level": "beginner"
+        },
+        {
+          "title": "Find the Town Judge",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/find-the-town-judge/",
+          "difficulty": "easy",
+          "tag": "graphs",
+          "level": "beginner"
+        },
+        {
+          "title": "Find Center of Star Graph",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/find-center-of-star-graph/",
+          "difficulty": "easy",
+          "tag": "graphs",
+          "level": "beginner"
+        },
+        {
+          "title": "Flood Fill",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/flood-fill/",
+          "difficulty": "easy",
+          "tag": "graphs",
+          "level": "beginner"
+        }
+      ]
+    },
+    {
+      "id": "dynamic-programming",
+      "title": "Dynamic Programming",
+      "note": "Solve problems with overlapping subproblems by caching results (memoization) or building answers iteratively bottom-up (tabulation).",
+      "problems": [
+        {
+          "title": "Climbing Stairs",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/climbing-stairs/",
+          "difficulty": "easy",
+          "tag": "dp",
+          "level": "beginner"
+        },
+        {
+          "title": "Min Cost Climbing Stairs",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+          "difficulty": "easy",
+          "tag": "dp",
+          "level": "beginner"
+        },
+        {
+          "title": "Pascal's Triangle",
+          "platform": "leetcode",
+          "link": "https://leetcode.com/problems/pascals-triangle/",
+          "difficulty": "easy",
+          "tag": "dp",
+          "level": "beginner"
+        },
+        {
+          "title": "Hit the Lottery (996A)",
+          "platform": "codeforces",
+          "link": "https://codeforces.com/problemset/problem/996/A",
+          "difficulty": "800",
+          "tag": "dp-greedy",
+          "level": "beginner"
+        }
+      ]
+    }
+  ]
+}

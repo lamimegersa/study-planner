@@ -1,0 +1,127 @@
+{
+  "learn": [
+    {
+      "id": "python",
+      "name": "Python",
+      "type": "language",
+      "prerequisite": null,
+      "available": true,
+      "levels": ["beginner", "intermediate", "advanced"],
+      "dataFile": "data/learn/python.json"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "type": "language",
+      "prerequisite": null,
+      "available": true,
+      "levels": ["beginner", "intermediate", "advanced"],
+      "dataFile": "data/learn/java.json"
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "type": "language",
+      "prerequisite": null,
+      "available": true,
+      "levels": ["beginner", "intermediate", "advanced"],
+      "dataFile": "data/learn/javascript.json"
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "type": "language",
+      "prerequisite": null,
+      "available": false,
+      "dataFile": "data/learn/typescript.json"
+    },
+    {
+      "id": "dart",
+      "name": "Dart",
+      "type": "language",
+      "prerequisite": null,
+      "available": true,
+      "levels": ["beginner", "intermediate", "advanced"],
+      "dataFile": "data/learn/dart.json"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "type": "language",
+      "prerequisite": null,
+      "available": true,
+      "levels": ["beginner", "intermediate", "advanced"],
+      "dataFile": "data/learn/php.json"
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "type": "language",
+      "prerequisite": null,
+      "available": false,
+      "dataFile": "data/learn/c.json"
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "type": "language",
+      "prerequisite": null,
+      "available": false,
+      "dataFile": "data/learn/cpp.json"
+    },
+    {
+      "id": "csharp",
+      "name": "C#",
+      "type": "language",
+      "prerequisite": null,
+      "available": false,
+      "dataFile": "data/learn/csharp.json"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "type": "language",
+      "prerequisite": null,
+      "available": false,
+      "dataFile": "data/learn/go.json"
+    },
+    {
+      "id": "kotlin",
+      "name": "Kotlin",
+      "type": "language",
+      "prerequisite": null,
+      "available": false,
+      "dataFile": "data/learn/kotlin.json"
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "type": "framework",
+      "prerequisite": "javascript",
+      "available": true,
+      "levels": ["beginner", "intermediate", "advanced"],
+      "dataFile": "data/learn/react.json"
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "type": "runtime",
+      "prerequisite": "javascript",
+      "available": true,
+      "levels": ["beginner", "intermediate", "advanced"],
+      "dataFile": "data/learn/nodejs.json"
+    },
+    {
+      "id": "flutter",
+      "name": "Flutter",
+      "type": "framework",
+      "prerequisite": "dart",
+      "available": true,
+      "levels": ["beginner", "intermediate", "advanced"],
+      "dataFile": "data/learn/flutter.json"
+    }
+  ],
+  "cp": {
+    "topicsFile": "data/cp/topics.json"
+  }
+}
